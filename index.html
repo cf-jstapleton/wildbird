@@ -1,0 +1,2498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WILDBIRD® — Master Advertising Campaign & Investor Growth Blueprint</title>
+  <script>document.documentElement.classList.add('js-enabled');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --canvas-plaster: #FBF7EE;
+      --surface-sand: #F2E9D8;
+      --surface-white: #FFFFFF;
+      --ink-char: #16120F;
+      --ink-muted: #574E45;
+      --ink-soft: #85786B;
+      --gold-roast: #E59A1A;
+      --gold-bright: #F7B733;
+      --chile-fresno: #C8381E;
+      --verde-tomatillo: #1E6B42;
+      --verde-light: #E6F4EC;
+      --border-warm: #E3D7C3;
+      --border-dark: #2D2621;
+
+      --font-display: 'Archivo Black', Impact, sans-serif;
+      --font-serif: 'Fraunces', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --shadow-card: 0 10px 30px -12px rgba(22, 18, 15, 0.12);
+      --shadow-pop: 0 18px 40px -14px rgba(22, 18, 15, 0.25);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--canvas-plaster);
+      color: var(--ink-char);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Top Brand Ticker */
+    .wb-ticker {
+      background: var(--ink-char);
+      color: var(--gold-roast);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 9px 0;
+      overflow: hidden;
+      border-bottom: 2px solid var(--gold-roast);
+      white-space: nowrap;
+    }
+    .wb-ticker-track {
+      display: inline-flex;
+      gap: 36px;
+      animation: tickerScroll 34s linear infinite;
+    }
+    .wb-ticker span.sep { color: var(--chile-fresno); }
+    @keyframes tickerScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Sticky Navigation */
+    .wb-nav {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(251, 247, 238, 0.96);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-warm);
+    }
+    .wb-nav-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .wb-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink-char);
+    }
+    .wb-brand-mark {
+      background: var(--ink-char);
+      color: var(--gold-roast);
+      font-family: var(--font-display);
+      font-size: 17px;
+      letter-spacing: 0.04em;
+      padding: 6px 12px;
+      border-radius: 6px;
+      border-bottom: 3px solid var(--chile-fresno);
+    }
+    .wb-brand-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .wb-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .wb-tab-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+    .wb-tab-btn:hover {
+      background: var(--surface-sand);
+      color: var(--ink-char);
+    }
+    .js-enabled .wb-tab-btn.active {
+      background: var(--ink-char);
+      color: var(--canvas-plaster);
+    }
+    html:not(.js-enabled) .wb-tab-btn {
+      background: var(--surface-sand);
+      color: var(--ink-char);
+      border-color: var(--border-warm);
+    }
+    .wb-tab-btn:focus-visible {
+      outline: 2px solid var(--chile-fresno);
+      outline-offset: 2px;
+    }
+
+    /* Progressive Enhancement Helpers (iMessage / Quick Look Safe) */
+    html:not(.js-enabled) .js-only { display: none !important; }
+    .js-enabled .nojs-only { display: none !important; }
+
+    .imessage-banner {
+      background: #231D18;
+      color: #F2E9D8;
+      border-bottom: 1px solid #3D322A;
+      padding: 10px 20px;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+    }
+    .imessage-banner strong { color: var(--gold-bright); }
+
+    /* Hero Manifesto Banner */
+    .wb-hero {
+      background: var(--ink-char);
+      color: var(--canvas-plaster);
+      position: relative;
+      overflow: hidden;
+      padding: 68px 24px 64px;
+      border-bottom: 4px solid var(--gold-roast);
+    }
+    .wb-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 82% 24%, rgba(229, 154, 26, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at 14% 86%, rgba(200, 56, 30, 0.22) 0%, transparent 45%);
+      pointer-events: none;
+    }
+    .wb-hero-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.35fr 0.95fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .wb-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold-bright);
+      background: rgba(229, 154, 26, 0.12);
+      border: 1px solid rgba(229, 154, 26, 0.35);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .wb-hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(42px, 6vw, 76px);
+      line-height: 0.95;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .wb-hero h1 .accent-gold { color: var(--gold-roast); }
+    .wb-hero h1 .accent-chile { color: var(--chile-fresno); }
+    .wb-hero-serif {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(20px, 2.2vw, 26px);
+      color: #EFE4D1;
+      margin-bottom: 22px;
+      line-height: 1.35;
+    }
+    .wb-hero-copy {
+      color: #C7BCB0;
+      font-size: 15.5px;
+      max-width: 620px;
+      margin-bottom: 28px;
+    }
+    .wb-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .wb-audience-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 6px 12px;
+      border-radius: 6px;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #F4EAD8;
+    }
+    .wb-audience-tag strong { color: var(--gold-bright); }
+
+    /* Hero Right: Verified Proof Card */
+    .wb-proof-card {
+      background: #211B17;
+      border: 1px solid #3A3029;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-pop);
+    }
+    .wb-proof-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid #3A3029;
+    }
+    .wb-proof-header h3 {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+    }
+    .wb-badge-verified {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      background: rgba(30, 107, 66, 0.25);
+      color: #6CE0A1;
+      border: 1px solid rgba(108, 224, 161, 0.35);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+    .wb-proof-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .wb-stat-box {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+    .wb-stat-val {
+      font-family: var(--font-display);
+      font-size: 26px;
+      color: var(--canvas-plaster);
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+    .wb-stat-val span { color: var(--gold-roast); }
+    .wb-stat-lbl {
+      font-size: 12px;
+      color: #BFB3A6;
+      line-height: 1.35;
+    }
+    .wb-proof-foot {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px dashed #3A3029;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: #A79B8E;
+    }
+
+    /* Main Container */
+    .wb-main {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .wb-panel {
+      display: block;
+      margin-bottom: 64px;
+      padding-bottom: 48px;
+      border-bottom: 2px dashed var(--border-warm);
+      scroll-margin-top: 84px;
+    }
+    .wb-panel:last-of-type {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .js-enabled .wb-panel {
+      display: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+      animation: fadeSlide 0.25s ease-out;
+    }
+    .js-enabled .wb-panel.active { display: block; }
+    .js-enabled.view-all-panels .wb-panel {
+      display: block;
+      margin-bottom: 64px;
+      padding-bottom: 48px;
+      border-bottom: 2px dashed var(--border-warm);
+    }
+    .js-enabled.view-all-panels .wb-panel:last-of-type {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Section Header */
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      margin-bottom: 28px;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--ink-char);
+      flex-wrap: wrap;
+    }
+    .sec-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--chile-fresno);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .sec-title {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3.6vw, 44px);
+      line-height: 1.02;
+      text-transform: uppercase;
+      color: var(--ink-char);
+    }
+    .sec-sub {
+      max-width: 440px;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Cards & Grids */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+    .card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+    }
+    .card-sand {
+      background: var(--surface-sand);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+    .card-dark {
+      background: var(--ink-char);
+      color: var(--canvas-plaster);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      border: 1px solid #2E2722;
+    }
+    .card h3 {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--ink-char);
+    }
+    .card-dark h3 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--gold-bright);
+      margin-bottom: 10px;
+    }
+    .tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 9px;
+      border-radius: 5px;
+      margin-bottom: 12px;
+    }
+    .tag-gold { background: #FFF2D6; color: #8C5700; border: 1px solid #F1CF85; }
+    .tag-chile { background: #FCE6E1; color: #9E240E; border: 1px solid #F0B6A9; }
+    .tag-verde { background: var(--verde-light); color: var(--verde-tomatillo); border: 1px solid #AEE0C3; }
+    .tag-dark { background: var(--ink-char); color: var(--gold-bright); }
+
+    /* White Space Positioning Chart */
+    .matrix-wrap {
+      background: var(--surface-white);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      margin-top: 24px;
+    }
+    .matrix-canvas {
+      position: relative;
+      height: 360px;
+      background:
+        linear-gradient(to right, transparent calc(50% - 1px), #DCCEB8 50%, transparent calc(50% + 1px)),
+        linear-gradient(to bottom, transparent calc(50% - 1px), #DCCEB8 50%, transparent calc(50% + 1px)),
+        radial-gradient(circle at 82% 20%, rgba(229, 154, 26, 0.16) 0%, transparent 42%),
+        #FCF9F2;
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-md);
+      margin: 18px 0 12px;
+      overflow: hidden;
+    }
+    .axis-lbl {
+      position: absolute;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--ink-soft);
+      background: rgba(252, 249, 242, 0.9);
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+    .axis-top { top: 10px; left: 50%; transform: translateX(-50%); color: var(--verde-tomatillo); }
+    .axis-bottom { bottom: 10px; left: 50%; transform: translateX(-50%); }
+    .axis-left { left: 10px; top: 50%; transform: translateY(-50%); }
+    .axis-right { right: 10px; top: 50%; transform: translateY(-50%); color: var(--chile-fresno); }
+
+    .competitor-dot {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .dot-circle {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #8B7E72;
+      border: 2px solid #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      margin-bottom: 4px;
+    }
+    .dot-name {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      background: rgba(255,255,255,0.92);
+      padding: 2px 7px;
+      border-radius: 4px;
+      border: 1px solid #E5DACA;
+      white-space: nowrap;
+    }
+    .dot-wildbird .dot-circle {
+      width: 24px;
+      height: 24px;
+      background: var(--chile-fresno);
+      border: 3px solid var(--gold-roast);
+      box-shadow: 0 0 0 8px rgba(229, 154, 26, 0.25);
+    }
+    .dot-wildbird .dot-name {
+      background: var(--ink-char);
+      color: var(--gold-bright);
+      border-color: var(--gold-roast);
+      font-family: var(--font-display);
+      font-size: 13px;
+      padding: 4px 10px;
+      letter-spacing: 0.04em;
+    }
+
+    /* Filter Bar for Creative Studio */
+    .filter-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: var(--surface-sand);
+      padding: 14px 18px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-warm);
+      margin-bottom: 24px;
+    }
+    .filter-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .filter-lbl {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-weight: 700;
+      margin-right: 4px;
+    }
+    .pill-btn {
+      border: 1px solid var(--border-warm);
+      background: var(--surface-white);
+      color: var(--ink-char);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill-btn:hover { border-color: var(--ink-char); }
+    .pill-btn.active {
+      background: var(--chile-fresno);
+      color: #fff;
+      border-color: var(--chile-fresno);
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--ink-char);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #C7BCB0;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--gold-roast);
+      color: var(--ink-char);
+    }
+
+    /* Billboard Visual Mockup */
+    .billboard-frame {
+      background: var(--ink-char);
+      border-radius: var(--radius-lg);
+      padding: 36px 38px;
+      color: var(--canvas-plaster);
+      position: relative;
+      overflow: hidden;
+      border: 6px solid #2A231E;
+      box-shadow: var(--shadow-pop);
+      min-height: 290px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .billboard-frame::after {
+      content: "";
+      position: absolute;
+      right: -60px;
+      top: -60px;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(229, 154, 26, 0.32) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .bb-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--gold-bright);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      position: relative;
+      z-index: 2;
+    }
+    .bb-headline {
+      font-family: var(--font-display);
+      font-size: clamp(30px, 4.2vw, 54px);
+      line-height: 0.96;
+      text-transform: uppercase;
+      margin: 22px 0 14px;
+      position: relative;
+      z-index: 2;
+      max-width: 780px;
+    }
+    .bb-headline em {
+      font-style: normal;
+      color: var(--gold-roast);
+    }
+    .bb-sub {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 19px;
+      color: #E5D9C8;
+      position: relative;
+      z-index: 2;
+    }
+    .bb-foot {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: #BDB0A1;
+      position: relative;
+      z-index: 2;
+    }
+    .bb-logo {
+      font-family: var(--font-display);
+      font-size: 18px;
+      color: var(--canvas-plaster);
+      letter-spacing: 0.05em;
+    }
+    .bb-gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .js-enabled .bb-card.is-hidden { display: none; }
+    .js-enabled .bb-lang-block.is-hidden { display: none; }
+    .bb-lang-block + .bb-lang-block {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px dashed rgba(247, 183, 51, 0.32);
+    }
+    .bb-lang-pill {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(229, 154, 26, 0.18);
+      border: 1px solid rgba(229, 154, 26, 0.45);
+      color: var(--gold-bright);
+      margin-bottom: 6px;
+    }
+    .bb-lang-block[data-bb-lang="es"] .bb-headline {
+      font-size: clamp(24px, 3.2vw, 40px);
+      margin: 12px 0 10px;
+    }
+    .bb-lang-block[data-bb-lang="es"] .bb-sub {
+      font-size: 16.5px;
+    }
+    .js-enabled.bb-single-lang .bb-lang-block[data-bb-lang="es"] .bb-headline {
+      font-size: clamp(30px, 4.2vw, 54px);
+      margin: 22px 0 14px;
+    }
+    .js-enabled.bb-single-lang .bb-lang-block[data-bb-lang="es"] .bb-sub {
+      font-size: 19px;
+    }
+    .js-enabled.bb-single-lang .bb-lang-pill { display: none; }
+    .stunt-grid {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    .table-scroll .wb-table {
+      min-width: 520px;
+    }
+
+    /* Social Video Storyboard Cards */
+    .reel-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+    }
+    .reel-top {
+      background: var(--ink-char);
+      color: var(--canvas-plaster);
+      padding: 16px 18px;
+      border-bottom: 3px solid var(--gold-roast);
+    }
+    .reel-platform {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold-bright);
+      margin-bottom: 6px;
+    }
+    .reel-title {
+      font-family: var(--font-display);
+      font-size: 19px;
+      line-height: 1.15;
+      text-transform: uppercase;
+    }
+    .reel-body {
+      padding: 18px;
+      font-size: 13.5px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+    .beat-row {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border-warm);
+    }
+    .beat-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .beat-time {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--chile-fresno);
+    }
+    .reel-cta {
+      background: var(--surface-sand);
+      padding: 12px 18px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-char);
+      border-top: 1px solid var(--border-warm);
+    }
+
+    /* 6-Store Cards */
+    .store-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-warm);
+      border-top: 4px solid var(--ink-char);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .store-card:hover { border-top-color: var(--chile-fresno); }
+    .store-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .store-name {
+      font-family: var(--font-display);
+      font-size: 20px;
+      text-transform: uppercase;
+    }
+    .store-addr {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-soft);
+    }
+    .store-stunt {
+      background: var(--surface-sand);
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 13px;
+    }
+    .store-stunt strong {
+      display: block;
+      font-size: 11px;
+      font-family: var(--font-mono);
+      text-transform: uppercase;
+      color: var(--chile-fresno);
+      margin-bottom: 4px;
+    }
+
+    /* Interactive Budget Simulator (Signature Element) */
+    .sim-shell {
+      background: var(--ink-char);
+      color: var(--canvas-plaster);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      border: 2px solid var(--gold-roast);
+      box-shadow: var(--shadow-pop);
+    }
+    .sim-controls {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 28px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid #352D27;
+      margin-bottom: 26px;
+    }
+    .budget-display {
+      font-family: var(--font-display);
+      font-size: 46px;
+      color: var(--gold-bright);
+      line-height: 1;
+      margin: 8px 0 12px;
+    }
+    .budget-slider {
+      width: 100%;
+      accent-color: var(--gold-roast);
+      height: 8px;
+      cursor: pointer;
+    }
+    .mode-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .mode-btn {
+      background: #241E1A;
+      border: 1px solid #41372F;
+      color: #DDD2C5;
+      padding: 12px 14px;
+      border-radius: 10px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .mode-btn:hover { border-color: var(--gold-roast); }
+    .mode-btn.active {
+      background: var(--gold-roast);
+      color: var(--ink-char);
+      border-color: var(--gold-bright);
+    }
+    .mode-btn strong { display: block; font-size: 13.5px; }
+    .mode-btn span { font-size: 11px; opacity: 0.85; }
+
+    .sim-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+    .sim-kpi {
+      background: rgba(255,255,255,0.045);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .sim-kpi-lbl {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      color: #B4A89B;
+      letter-spacing: 0.08em;
+    }
+    .sim-kpi-val {
+      font-family: var(--font-display);
+      font-size: 28px;
+      color: #fff;
+      margin: 6px 0 4px;
+    }
+    .sim-kpi-sub { font-size: 11.5px; color: #6CE0A1; }
+
+    .alloc-row {
+      display: grid;
+      grid-template-columns: 200px 1fr 90px 110px;
+      gap: 14px;
+      align-items: center;
+      padding: 11px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      font-size: 13.5px;
+    }
+    .alloc-bar-bg {
+      height: 12px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .alloc-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+    .sim-note {
+      margin-top: 18px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: #9E9285;
+      line-height: 1.5;
+    }
+
+    /* Tables */
+    .wb-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      margin-top: 12px;
+    }
+    .wb-table th {
+      text-align: left;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 12px 14px;
+      background: var(--ink-char);
+      color: var(--gold-bright);
+    }
+    .wb-table td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border-warm);
+      vertical-align: top;
+    }
+    .wb-table tr:nth-child(even) td { background: rgba(242, 233, 216, 0.35); }
+
+    /* Copyable Script Blocks */
+    .script-box {
+      background: #FCF9F3;
+      border: 1px solid var(--border-warm);
+      border-left: 4px solid var(--chile-fresno);
+      border-radius: 8px;
+      padding: 18px;
+      font-size: 13.5px;
+      white-space: pre-line;
+      position: relative;
+    }
+    .copy-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: var(--ink-char);
+      color: var(--gold-bright);
+      border: none;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .copy-btn:hover { background: var(--chile-fresno); color: #fff; }
+
+    /* Lists */
+    ul.clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 14px;
+    }
+    ul.clean-list li {
+      padding-left: 18px;
+      position: relative;
+    }
+    ul.clean-list li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--chile-fresno);
+      font-weight: 900;
+    }
+
+    /* Footer */
+    .wb-footer {
+      background: var(--ink-char);
+      color: #ADA193;
+      padding: 32px 24px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      border-top: 3px solid var(--gold-roast);
+    }
+    .wb-footer-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .wb-hero-inner, .sim-controls, .grid-2, .grid-3, .grid-4, .sim-kpis, .stunt-grid {
+        grid-template-columns: 1fr;
+      }
+      .alloc-row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+      .wb-proof-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      html:not(.js-enabled) .wb-nav { position: static; }
+      .wb-nav-inner { padding: 10px 14px; gap: 10px; }
+      .wb-tabs {
+        width: 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 4px;
+      }
+      .wb-tab-btn { font-size: 12px; padding: 7px 11px; flex: 0 0 auto; }
+      .wb-hero { padding: 42px 16px 40px; }
+      .wb-main { padding: 28px 16px 60px; }
+    }
+    @media (max-width: 600px) {
+      .wb-proof-grid { grid-template-columns: 1fr; }
+      .mode-grid { grid-template-columns: 1fr; }
+      .billboard-frame { padding: 22px 18px; }
+      .sim-shell { padding: 22px 16px; }
+      .card, .card-sand, .card-dark, .matrix-wrap { padding: 18px 16px; }
+      .matrix-canvas { height: 320px; }
+      .axis-lbl { font-size: 9px; padding: 2px 5px; }
+      .dot-name { font-size: 10px; padding: 2px 5px; }
+      .dot-wildbird .dot-name { font-size: 11px; padding: 3px 7px; }
+    }
+    /* Accessibility Skip Link & Print-Only Clickable Chapter Index */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--ink-char);
+      color: var(--gold-bright);
+      padding: 10px 16px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      z-index: 999;
+      text-decoration: none;
+    }
+    .skip-link:focus { left: 12px; top: 12px; border-radius: 6px; }
+
+    .pdf-toc {
+      display: none;
+      max-width: 1320px;
+      margin: 22px auto 0;
+      padding: 20px 24px;
+      background: var(--surface-white);
+      border: 1px solid var(--border-warm);
+      border-top: 4px solid var(--gold-roast);
+      border-radius: var(--radius-md);
+    }
+    .pdf-toc-kicker {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--chile-fresno);
+      margin-bottom: 6px;
+    }
+    .pdf-toc-title {
+      font-family: var(--font-display);
+      font-size: 20px;
+      text-transform: uppercase;
+      color: var(--ink-char);
+      margin-bottom: 12px;
+    }
+    .pdf-toc-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      list-style: none;
+    }
+    .pdf-toc-link {
+      display: block;
+      text-decoration: none;
+      background: var(--surface-sand);
+      border: 1px solid var(--border-warm);
+      border-radius: 8px;
+      padding: 10px 12px;
+      color: var(--ink-char);
+    }
+    .pdf-toc-link strong {
+      display: block;
+      font-size: 12.5px;
+      color: var(--ink-char);
+    }
+    .pdf-toc-link span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    @page {
+      size: letter portrait;
+      margin: 0.45in 0.45in 0.55in 0.45in;
+      @bottom-left {
+        content: "WILDBIRD® • Master Advertising Campaign & Investor Growth Blueprint (Chapters 1–6)";
+        font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+        font-size: 8pt;
+        color: #6E6256;
+      }
+      @bottom-right {
+        content: "Page " counter(page) " of " counter(pages);
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 8pt;
+        color: #6E6256;
+      }
+    }
+
+    @media print {
+      *, *::before, *::after {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+      }
+      html, body {
+        background: var(--canvas-plaster) !important;
+        font-size: 12.5px;
+      }
+      .skip-link, .wb-ticker, .wb-nav, .imessage-banner, .js-only, .copy-btn {
+        display: none !important;
+      }
+      .pdf-toc { display: block !important; break-inside: avoid; }
+      .sim-shell .nojs-only { display: block !important; }
+      .wb-hero { padding: 34px 24px 32px !important; }
+      .wb-main { padding: 20px 12px 24px !important; }
+      .wb-panel, .js-enabled .wb-panel {
+        display: block !important;
+        margin-bottom: 24px !important;
+        padding-bottom: 18px !important;
+        border-bottom: none !important;
+        break-before: page;
+        page-break-before: always;
+      }
+      .wb-panel:first-of-type {
+        break-before: page;
+        page-break-before: always;
+      }
+      h1 { bookmark-level: 1; }
+      h2.sec-title { bookmark-level: 1; }
+      h3 { bookmark-level: 2; }
+      .js-enabled .bb-card.is-hidden,
+      .js-enabled .bb-lang-block.is-hidden { display: block !important; }
+      .js-enabled.bb-single-lang .bb-lang-pill { display: inline-block !important; }
+      .js-enabled.bb-single-lang .bb-lang-block[data-bb-lang="es"] .bb-headline {
+        font-size: 26px !important;
+        margin: 10px 0 8px !important;
+      }
+      .card, .card-sand, .card-dark, .billboard-frame, .reel-card,
+      .store-card, .sim-kpi, .script-box, .matrix-wrap, .wb-proof-card {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      .table-scroll { overflow: visible !important; }
+      .table-scroll .wb-table { min-width: 0 !important; width: 100% !important; }
+      .wb-table tr { break-inside: avoid !important; page-break-inside: avoid !important; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to WILDBIRD Campaign Blueprint</a>
+
+  <!-- Top Brand Ticker -->
+  <div class="wb-ticker" aria-hidden="true">
+    <div class="wb-ticker-track">
+      <span>WILDBIRD® MASTER CAMPAIGN BLUEPRINT</span><span class="sep">◆</span>
+      <span>NO STEAK. NO SHRIMP. JUST BETTER CHICKEN.</span><span class="sep">◆</span>
+      <span>1975 POLLO FELIZ → 2001 CHICKENUEVO → 6 LA LOCATIONS</span><span class="sep">◆</span>
+      <span>41G–180G REAL PROTEIN • NEVER FRIED • CARVED TO ORDER</span><span class="sep">◆</span>
+      <span>DUAL-TRACK: CONSUMER DEMAND + INVESTOR CATEGORY THESIS</span><span class="sep">◆</span>
+      <span>WILDBIRD® MASTER CAMPAIGN BLUEPRINT</span><span class="sep">◆</span>
+      <span>NO STEAK. NO SHRIMP. JUST BETTER CHICKEN.</span><span class="sep">◆</span>
+      <span>1975 POLLO FELIZ → 2001 CHICKENUEVO → 6 LA LOCATIONS</span><span class="sep">◆</span>
+      <span>41G–180G REAL PROTEIN • NEVER FRIED • CARVED TO ORDER</span><span class="sep">◆</span>
+      <span>DUAL-TRACK: CONSUMER DEMAND + INVESTOR CATEGORY THESIS</span><span class="sep">◆</span>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <nav class="wb-nav" aria-label="Campaign Blueprint Sections">
+    <div class="wb-nav-inner">
+      <a href="#top" class="wb-brand">
+        <span class="wb-brand-mark">WILDBIRD®</span>
+        <span class="wb-brand-sub">Growth &amp; Ad War Room</span>
+      </a>
+      <div class="wb-tabs" role="tablist">
+        <a href="#panel-big-idea" class="wb-tab-btn active" role="tab" aria-selected="true" data-tab="big-idea">1. The Big Idea</a>
+        <a href="#panel-creative" class="wb-tab-btn" role="tab" aria-selected="false" data-tab="creative">2. Ad Studio &amp; Copy</a>
+        <a href="#panel-la-blitz" class="wb-tab-btn" role="tab" aria-selected="false" data-tab="la-blitz">3. 6-Store LA Blitz</a>
+        <a href="#panel-investor" class="wb-tab-btn" role="tab" aria-selected="false" data-tab="investor">4. Investor Thesis</a>
+        <a href="#panel-simulator" class="wb-tab-btn" role="tab" aria-selected="false" data-tab="simulator">5. Budget &amp; ROI Lab</a>
+        <a href="#panel-launch-kit" class="wb-tab-btn" role="tab" aria-selected="false" data-tab="launch-kit">6. Outreach &amp; KPIs</a>
+        <a href="#panel-big-idea" class="wb-tab-btn js-only" role="tab" aria-selected="false" data-tab="all">All 6 Chapters</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Quick Look / iMessage Static Reader Notice (Auto-Hidden When Interactive JS Is Enabled) -->
+  <div class="imessage-banner nojs-only">
+    <strong>COMPLETE 6-CHAPTER EDITION</strong> • All tabs, bilingual billboards, 6 LA store playbooks &amp; budget scenarios are expanded below — scroll to read everything (or open in Safari for interactive filters &amp; slider).
+  </div>
+
+  <!-- Hero Section -->
+  <header class="wb-hero" id="top">
+    <div class="wb-hero-inner">
+      <div>
+        <div class="wb-eyebrow">Master Brand, Paid Media &amp; Capital-Raise Campaign</div>
+        <h1>ONE BIRD.<br/><span class="accent-gold">ZERO</span> <span class="accent-chile">SHORTCUTS.</span></h1>
+        <p class="wb-hero-serif">“Pollo done right wasn’t a special occasion. It was Wednesday.” — Turning 50 years of family obsession into Los Angeles’s default daily protein ritual and fast-casual’s next institutional breakout.</p>
+        <p class="wb-hero-copy">
+          America’s chicken boom is stuck between two flawed extremes: heavy, fried, post-meal-regret chains and $20 salad bowls that leave you hungry an hour later. WILDBIRD owns the untouched center — golden-roasted, 24-hour citrus-chile brined, carved to order, 41g–90g protein plates built on single-SKU discipline. This campaign turns that product truth into store lines, corporate catering velocity, and institutional investor conviction.
+        </p>
+        <div class="wb-pill-row">
+          <span class="wb-audience-tag"><strong>Audience 1:</strong> LA Daily Eaters &amp; Fitness</span>
+          <span class="wb-audience-tag"><strong>Audience 2:</strong> Studio &amp; Office Catering</span>
+          <span class="wb-audience-tag"><strong>Audience 3:</strong> Growth &amp; Restaurant Investors</span>
+        </div>
+      </div>
+
+      <aside class="wb-proof-card" aria-label="Verified Brand Foundation">
+        <div class="wb-proof-header">
+          <h3>Verified Brand Arsenal</h3>
+          <span class="wb-badge-verified">Grounded in eatwildbird.com</span>
+        </div>
+        <div class="wb-proof-grid">
+          <div class="wb-stat-box">
+            <div class="wb-stat-val">50<span>+ YRS</span></div>
+            <div class="wb-stat-lbl">Family chicken lineage: Pollo Feliz (1975) → Chickenuevo (2001) → WILDBIRD (2020)</div>
+          </div>
+          <div class="wb-stat-box">
+            <div class="wb-stat-val">6 <span>LA UNITS</span></div>
+            <div class="wb-stat-lbl">Hollywood, DTLA, Westwood (UCLA), 3rd &amp; La Brea, El Segundo, Culver City</div>
+          </div>
+          <div class="wb-stat-box">
+            <div class="wb-stat-val">41–90<span>G</span></div>
+            <div class="wb-stat-lbl">Real protein per single meal ($15–$19); 180g on Whole Bird ($36)</div>
+          </div>
+          <div class="wb-stat-box">
+            <div class="wb-stat-val">$189–<span>$519</span></div>
+            <div class="wb-stat-lbl">Built-in Catering Feasts (9–30 guests) + $46 Family Dinner Box</div>
+          </div>
+        </div>
+        <div class="wb-proof-foot">
+          Product Moat: Free-range, antibiotic-free, never frozen • Butterflied by hand • Brined 24 hrs • Golden roasted (never fried) • Carved to order • Fresh daily salsas &amp; aguas frescas.
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <!-- Clickable PDF Chapter Directory (Visible in Print / PDF Exports) -->
+  <nav class="pdf-toc" aria-label="PDF Table of Contents — All 6 Chapters">
+    <div class="pdf-toc-kicker">Interactive PDF Directory • Click Any Chapter Below to Jump Directly</div>
+    <h2 class="pdf-toc-title">All 6 Campaign Blueprint Chapters Included</h2>
+    <ul class="pdf-toc-grid">
+      <li><a class="pdf-toc-link" href="#panel-big-idea"><strong>1. The Big Idea</strong><span>Platform, Enemy, Habit &amp; White-Space Matrix</span></a></li>
+      <li><a class="pdf-toc-link" href="#panel-creative"><strong>2. Ad Studio &amp; Copy</strong><span>4 Bilingual Billboards, Reels, Search &amp; Audio</span></a></li>
+      <li><a class="pdf-toc-link" href="#panel-la-blitz"><strong>3. 6-Store LA Blitz</strong><span>Micro-Playbooks for All 6 Locations + PR Stunt</span></a></li>
+      <li><a class="pdf-toc-link" href="#panel-investor"><strong>4. Investor Thesis</strong><span>Category Moat, Unit Economics &amp; Diligence</span></a></li>
+      <li><a class="pdf-toc-link" href="#panel-simulator"><strong>5. Budget &amp; ROI Lab</strong><span>$45K Baseline + All 4 Modes &amp; Spend Tiers</span></a></li>
+      <li><a class="pdf-toc-link" href="#panel-launch-kit"><strong>6. Outreach &amp; KPIs</strong><span>Investor/Catering/Creator Scripts &amp; Scorecard</span></a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Tabbed Content -->
+  <main class="wb-main" id="main-content">
+
+    <!-- PANEL 1: THE BIG IDEA -->
+    <section class="wb-panel active" id="panel-big-idea" role="tabpanel">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Chapter 01 • Strategic Core</div>
+          <h2 class="sec-title">The Campaign Platform: “No Exits. Just Better Chicken.”</h2>
+        </div>
+        <p class="sec-sub">Most restaurant ads talk about flavor adjectives. Great category-building ads pick a fight with the status quo and turn an operational truth into cultural swagger.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag tag-chile">The Enemy</span>
+          <h3>Heat Lamps, Fry Oil &amp; Hedged Menus</h3>
+          <p style="font-size:14px; color:var(--ink-muted);">
+            The most eaten protein on Earth has been trapped between greasy fried tenders (Canes, Dave’s) and tired rotisserie/QSR chains sitting under heat lamps. Meanwhile, wellness bowls charge $19 for lettuce and 24g of dry chicken. WILDBIRD calls out the compromise directly — without ever sounding preachy.
+          </p>
+        </article>
+        <article class="card">
+          <span class="tag tag-gold">The Cultural Hook</span>
+          <h3>“Win Wednesday.” (Everyday Habit)</h3>
+          <p style="font-size:14px; color:var(--ink-muted);">
+            Fried chicken is a Friday cheat meal. WILDBIRD is a <strong>3x-a-week Tuesday, Wednesday, Thursday weapon</strong>: post-Equinox/Runyon lunch, studio crew dinner, or $46 family table rescue. High frequency is what builds both cult consumer loyalty and investor-grade AUVs.
+          </p>
+        </article>
+        <article class="card">
+          <span class="tag tag-verde">The Proof Point</span>
+          <h3>24 Hours of Prep in 4 Minutes</h3>
+          <p style="font-size:14px; color:var(--ink-muted);">
+            Every ad visually dramatizes the 5-step craft — hand-butterflied, 24-hour citrus-chile brine, oven golden-roast, carved live while you watch, topped with morning-made salsas (Wild Sauce, Salsa Verde, Nashville Fire). <strong>Craft creates pricing power.</strong>
+          </p>
+        </article>
+      </div>
+
+      <!-- White Space Matrix -->
+      <div class="matrix-wrap">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div>
+            <span class="tag tag-dark" style="margin-bottom:4px;">Category Positioning Map</span>
+            <h3 style="margin:0;">The Uncontested Fast-Casual Quadrant WILDBIRD Owns</h3>
+          </div>
+          <span style="font-family:var(--font-mono); font-size:11.5px; color:var(--ink-soft);">Y-Axis: Everyday Health &amp; Clean Protein • X-Axis: Single-Protein Focus &amp; Culinary Soul</span>
+        </div>
+
+        <div class="matrix-canvas" aria-label="Competitive positioning chart showing WILDBIRD in the top right quadrant">
+          <span class="axis-lbl axis-top">▲ Clean, High-Protein &amp; Everyday Craveable</span>
+          <span class="axis-lbl axis-bottom">▼ Fried / Heavy / Occasional Cheat Meal</span>
+          <span class="axis-lbl axis-left">◄ Broad / Commodity / Corporate</span>
+          <span class="axis-lbl axis-right">Single-Craft Focus &amp; Cultural Soul ►</span>
+
+          <!-- Competitors -->
+          <div class="competitor-dot" style="left: 24%; top: 24%;">
+            <div class="dot-circle"></div>
+            <div class="dot-name">Sweetgreen</div>
+          </div>
+          <div class="competitor-dot" style="left: 38%; top: 28%;">
+            <div class="dot-circle"></div>
+            <div class="dot-name">CAVA</div>
+          </div>
+          <div class="competitor-dot" style="left: 22%; top: 55%;">
+            <div class="dot-circle"></div>
+            <div class="dot-name">El Pollo Loco</div>
+          </div>
+          <div class="competitor-dot" style="left: 30%; top: 44%;">
+            <div class="dot-circle"></div>
+            <div class="dot-name">Chipotle</div>
+          </div>
+          <div class="competitor-dot" style="left: 74%; top: 76%;">
+            <div class="dot-circle"></div>
+            <div class="dot-name">Raising Cane’s</div>
+          </div>
+          <div class="competitor-dot" style="left: 82%; top: 68%;">
+            <div class="dot-circle"></div>
+            <div class="dot-name">Dave’s Hot Chicken</div>
+          </div>
+          <div class="competitor-dot" style="left: 48%; top: 82%;">
+            <div class="dot-circle"></div>
+            <div class="dot-name">Chick-fil-A / Popeyes</div>
+          </div>
+
+          <!-- WILDBIRD -->
+          <div class="competitor-dot dot-wildbird" style="left: 80%; top: 20%;">
+            <div class="dot-circle"></div>
+            <div class="dot-name">WILDBIRD®</div>
+          </div>
+        </div>
+
+        <p style="font-size:13.5px; color:var(--ink-muted);">
+          <strong>Strategic Takeaway for Advertisers &amp; Investors:</strong> Raising Cane’s proved single-protein focus creates runaway margins and operational speed, while CAVA and Sweetgreen proved consumers happily pay $16–$19 for clean, customizable daily meals. <strong>Nobody has fused Raising Cane’s single-protein operational moat with SoCal-Mex scratch culinary soul and 50g–90g unfried protein density.</strong> That is WILDBIRD’s billion-dollar lane.
+        </p>
+      </div>
+
+      <!-- 3-Track Campaign Architecture -->
+      <div class="grid-3" style="margin-top:24px;">
+        <div class="card-dark">
+          <span class="tag tag-gold">Track A • Fame &amp; Foot Traffic</span>
+          <h3>“Never Fried. Always Fire.”</h3>
+          <p style="font-size:13.5px; color:#D5C9BC; margin-bottom:12px;">Dominates LA commuting corridors, fitness studios, and UCLA/Mid-City feeds with unmistakable amber-and-char billboards and ASMR carving Reels.</p>
+          <div style="font-family:var(--font-mono); font-size:11px; color:var(--gold-bright);">Primary Conversion: Walk-in + App Code HIGHFIVE ($5 Off)</div>
+        </div>
+        <div class="card-dark">
+          <span class="tag tag-chile">Track B • High-Margin B2B</span>
+          <h3>“Feed the Flock, Not Sad Sandwiches.”</h3>
+          <p style="font-size:13.5px; color:#D5C9BC; margin-bottom:12px;">Targets EAs, studio production coordinators, and tech office managers within 2 miles of Culver City, El Segundo, Hollywood, and DTLA.</p>
+          <div style="font-family:var(--font-mono); font-size:11px; color:var(--gold-bright);">Primary Conversion: $189–$519 Feasts &amp; Recurring Weekly Accounts</div>
+        </div>
+        <div class="card-dark">
+          <span class="tag tag-verde">Track C • Capital &amp; Expansion</span>
+          <h3>“50 Years in the Making. Built to Scale.”</h3>
+          <p style="font-size:13.5px; color:#D5C9BC; margin-bottom:12px;">Turns PR (Eater LA, QSR, NRN, LinkedIn founder narrative) and visible LA billboard fame into inbound investor warmth before meetings even begin.</p>
+          <div style="font-family:var(--font-mono); font-size:11px; color:var(--gold-bright);">Primary Conversion: Investor Intro Meetings &amp; Strategic Growth Capital</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 2: CREATIVE STUDIO & LIVE AD MOCKUPS -->
+    <section class="wb-panel" id="panel-creative" role="tabpanel">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Chapter 02 • Ready-to-Run Creative Studio</div>
+          <h2 class="sec-title">Billboards, Social Reels, Paid Search &amp; Audio</h2>
+        </div>
+        <p class="sec-sub">Filter by target persona or flip the bilingual switch — honoring WILDBIRD’s authentic English &amp; Spanish LA heritage.</p>
+      </div>
+
+      <!-- Interactive Filter Bar (Shown Only When JS Is Active) -->
+      <div class="filter-bar js-only js-only-flex">
+        <div class="filter-group">
+          <span class="filter-lbl">Billboard Concept:</span>
+          <button class="pill-btn active" data-bb="flagship">Flagship Manifesto</button>
+          <button class="pill-btn" data-bb="protein">Gym / 90g Protein</button>
+          <button class="pill-btn" data-bb="catering">Studio / Office Catering</button>
+          <button class="pill-btn" data-bb="family">$46 Dinner Rescue</button>
+          <button class="pill-btn" data-bb="all">Show All 4</button>
+        </div>
+        <div class="filter-group">
+          <span class="filter-lbl">Language:</span>
+          <div class="lang-toggle">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="es">ES</button>
+            <button class="lang-btn" data-lang="both">EN + ES</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bilingual Billboard Showcase (All 4 Visible in iMessage / Static Mode; Filterable in JS Mode) -->
+      <div class="bb-gallery" id="billboard-gallery">
+
+        <!-- Billboard 1: Flagship -->
+        <div class="billboard-frame bb-card" data-bb-card="flagship">
+          <div class="bb-meta">
+            <span>PLACEMENT: SUNSET BLVD &amp; 405 DIGITAL OOH • 14×48 FT</span>
+            <span>01 / FLAGSHIP BRAND HALO</span>
+          </div>
+          <div>
+            <div class="bb-lang-block" data-bb-lang="en">
+              <span class="bb-lang-pill">English</span>
+              <div class="bb-headline">NO STEAK. NO SHRIMP.<br/><em>JUST BETTER CHICKEN.</em></div>
+              <div class="bb-sub">Brined 24 hours. Golden-roasted. Carved to order. Pollo done right isn’t a special occasion — it’s Wednesday.</div>
+            </div>
+            <div class="bb-lang-block" data-bb-lang="es">
+              <span class="bb-lang-pill">Español</span>
+              <div class="bb-headline">SIN RES. SIN CAMARÓN.<br/><em>SOLO MEJOR POLLO.</em></div>
+              <div class="bb-sub">Marinado 24 horas. Dorado al horno. Cortado al momento. El pollo bien hecho no es ocasión especial — es miércoles.</div>
+            </div>
+          </div>
+          <div class="bb-foot">
+            <span class="bb-logo">WILDBIRD®</span>
+            <span>6 LA LOCATIONS • $5 OFF 1ST ORDER CODE: HIGHFIVE • EATWILDBIRD.COM</span>
+          </div>
+        </div>
+
+        <!-- Billboard 2: Protein -->
+        <div class="billboard-frame bb-card" data-bb-card="protein">
+          <div class="bb-meta">
+            <span>PLACEMENT: WESTWOOD (UCLA), EL SEGUNDO &amp; EQUINOX CORRIDORS</span>
+            <span>02 / FITNESS &amp; MACRO CONQUEST</span>
+          </div>
+          <div>
+            <div class="bb-lang-block" data-bb-lang="en">
+              <span class="bb-lang-pill">English</span>
+              <div class="bb-headline">90 GRAMS OF PROTEIN.<br/><em>ZERO FRY OIL. $19.</em></div>
+              <div class="bb-sub">Your $22 salad bowl left you hungry. Meet the Half Bird — free-range, citrus-brined, golden-roasted fuel.</div>
+            </div>
+            <div class="bb-lang-block" data-bb-lang="es">
+              <span class="bb-lang-pill">Español</span>
+              <div class="bb-headline">90 GRAMOS DE PROTEÍNA.<br/><em>NUNCA FRITO. $19.</em></div>
+              <div class="bb-sub">Pollo de libre pastoreo, marinado 24 horas en cítricos y chile. Comida real para tu rutina diaria.</div>
+            </div>
+          </div>
+          <div class="bb-foot">
+            <span class="bb-logo">WILDBIRD®</span>
+            <span>WESTWOOD • EL SEGUNDO • CULVER • HOLLYWOOD • DTLA • LA BREA</span>
+          </div>
+        </div>
+
+        <!-- Billboard 3: Catering -->
+        <div class="billboard-frame bb-card" data-bb-card="catering">
+          <div class="bb-meta">
+            <span>PLACEMENT: CULVER CITY STUDIOS, HOLLYWOOD &amp; DTLA TOWERS</span>
+            <span>03 / B2B CATERING ENGINE</span>
+          </div>
+          <div>
+            <div class="bb-lang-block" data-bb-lang="en">
+              <span class="bb-lang-pill">English</span>
+              <div class="bb-headline">FEED THE FLOCK.<br/><em>RETIRE SAD SANDWICHES.</em></div>
+              <div class="bb-sub">Golden-roasted chicken feasts for 9 to 30+ ($189–$519). Scratch sides, fresh daily salsas, zero afternoon crash.</div>
+            </div>
+            <div class="bb-lang-block" data-bb-lang="es">
+              <span class="bb-lang-pill">Español</span>
+              <div class="bb-headline">ALIMENTA A TODO TU EQUIPO.<br/><em>SIN SÁNDWICHES ABURRIDOS.</em></div>
+              <div class="bb-sub">Banquetes de pollo dorado al horno para 9 a 30+ personas. Guarniciones desde cero y salsas frescas del día.</div>
+            </div>
+          </div>
+          <div class="bb-foot">
+            <span class="bb-logo">WILDBIRD®</span>
+            <span>BOOK OFFICE &amp; STUDIO CATERING AT EATWILDBIRD.COM</span>
+          </div>
+        </div>
+
+        <!-- Billboard 4: Family Dinner Rescue -->
+        <div class="billboard-frame bb-card" data-bb-card="family">
+          <div class="bb-meta">
+            <span>PLACEMENT: 3RD &amp; LA BREA / MID-CITY / 405 EVENING COMMUTE</span>
+            <span>04 / DINNER RESCUE ($46 BOX)</span>
+          </div>
+          <div>
+            <div class="bb-lang-block" data-bb-lang="en">
+              <span class="bb-lang-pill">English</span>
+              <div class="bb-headline">DINNER FOR FIVE.<br/><em>$46. ZERO DISHES.</em></div>
+              <div class="bb-sub">The Chicken Dinner Box: golden-roasted chicken, chips &amp; guac, 2 large market sides, 2 premium sides &amp; fresh salsa.</div>
+            </div>
+            <div class="bb-lang-block" data-bb-lang="es">
+              <span class="bb-lang-pill">Español</span>
+              <div class="bb-headline">CENA PARA CINCO.<br/><em>$46. SIN LAVAR PLATOS.</em></div>
+              <div class="bb-sub">Chicken Dinner Box: pollo dorado al horno, totopos con guacamole, guarniciones hechas hoy y salsa fresca.</div>
+            </div>
+          </div>
+          <div class="bb-foot">
+            <span class="bb-logo">WILDBIRD®</span>
+            <span>ORDER AHEAD FOR PICKUP • CODE HIGHFIVE FOR $5 OFF</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Paid Social Video Storyboards -->
+      <h3 style="font-family:var(--font-display); font-size:24px; text-transform:uppercase; margin:34px 0 16px;">Paid Social Video Scripts (TikTok / IG Reels / YouTube Shorts)</h3>
+      <div class="grid-3">
+        <article class="reel-card">
+          <div class="reel-top">
+            <div class="reel-platform">Video 01 • ASMR Sensory Hook (15s)</div>
+            <div class="reel-title">“THE 24-HOUR CARVE”</div>
+          </div>
+          <div class="reel-body">
+            <div class="beat-row">
+              <span class="beat-time">0:00–0:03</span>
+              <div><strong>HOOK (Macro Audio):</strong> Loud chef’s knife crunching through crackling golden-roasted skin, steam rising. On-screen text: <em>“Your chicken sat under a heat lamp. Ours was brined 24 hours.”</em></div>
+            </div>
+            <div class="beat-row">
+              <span class="beat-time">0:03–0:09</span>
+              <div><strong>FAST CUTS:</strong> Citrus-chile marinade pour → oven roast glow → Wild Sauce drizzle over Half Bird + Street Corn + warm tortillas.</div>
+            </div>
+            <div class="beat-row">
+              <span class="beat-time">0:09–0:15</span>
+              <div><strong>PAYOFF:</strong> Big bite + protein overlay <strong>“90g Protein. Never Fried. $19.”</strong> End card: 6 LA spots + code <strong>HIGHFIVE</strong>.</div>
+            </div>
+          </div>
+          <div class="reel-cta">Target: 3-mile radius around all 6 stores • Objective: App Installs &amp; First Online Orders</div>
+        </article>
+
+        <article class="reel-card">
+          <div class="reel-top">
+            <div class="reel-platform">Video 02 • Founder Heritage Story (30s)</div>
+            <div class="reel-title">“THE BACK OF THE KITCHEN”</div>
+          </div>
+          <div class="reel-body">
+            <div class="beat-row">
+              <span class="beat-time">0:00–0:05</span>
+              <div><strong>HOOK:</strong> Founder Oscar Rembao in kitchen apron before sunrise, butterflying birds. Voiceover: <em>“I grew up in the back of a Sinaloa-style chicken restaurant. My parents arrived with nothing and bet everything on one bird.”</em></div>
+            </div>
+            <div class="beat-row">
+              <span class="beat-time">0:05–0:18</span>
+              <div><strong>LINEAGE FLASH:</strong> Archival-style cards: <strong>1975 Pollo Feliz → 2001 Chickenuevo → Today WILDBIRD LA.</strong> Morning salsa blending, local tortillas warming.</div>
+            </div>
+            <div class="beat-row">
+              <span class="beat-time">0:18–0:30</span>
+              <div><strong>CLOSE:</strong> <em>“No steak. No shrimp. No exits. One thing, mastered. Second generation deep.”</em> Dual-serves both loyal LA foodies AND investors researching the founder.</div>
+            </div>
+          </div>
+          <div class="reel-cta">Target: LA Foodies, LinkedIn/IG Investor Lookalikes, Press Pitch Companion</div>
+        </article>
+
+        <article class="reel-card">
+          <div class="reel-top">
+            <div class="reel-platform">Video 03 • Protein &amp; Macro Challenge (20s)</div>
+            <div class="reel-title">“THE $19 POST-GYM HACK”</div>
+          </div>
+          <div class="reel-body">
+            <div class="beat-row">
+              <span class="beat-time">0:00–0:04</span>
+              <div><strong>HOOK:</strong> Creator walking out of Equinox/UCLA Wooden Center holding WILDBIRD bag: <em>“Stop paying $22 for a bowl with 26 grams of sad chicken.”</em></div>
+            </div>
+            <div class="beat-row">
+              <span class="beat-time">0:04–0:13</span>
+              <div><strong>RECEIPT + MACRO BREAKDOWN:</strong> Unboxes Half Bird (<strong>90g protein, $19</strong>) or Burrito Mexicano (<strong>76–88g protein, $15</strong>) + Brussels Sprouts + Hibiscus-Strawberry Agua Fresca.</div>
+            </div>
+            <div class="beat-row">
+              <span class="beat-time">0:13–0:20</span>
+              <div><strong>CTA:</strong> <em>“Free-range, never fried, tastes illegal. Use HIGHFIVE for $5 off your first order.”</em></div>
+            </div>
+          </div>
+          <div class="reel-cta">Target: LA Fitness, Run Clubs, UCLA Students, El Segundo / Culver Pros</div>
+        </article>
+      </div>
+
+      <!-- Paid Search & Audio Copy -->
+      <div class="grid-2" style="margin-top:24px;">
+        <div class="card">
+          <span class="tag tag-gold">Google Search &amp; Maps High-Intent Ads</span>
+          <h3>Capturing Hungry Buyers Within 2 Miles</h3>
+          <div class="table-scroll">
+          <table class="wb-table">
+            <thead>
+              <tr>
+                <th>Keyword Cluster</th>
+                <th>Ad Headline &amp; Hook</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>“healthy lunch near me” / “high protein lunch LA”</strong></td>
+                <td><strong>WILDBIRD® Golden-Roasted Chicken</strong> — 41g–90g Protein Plates. Never Fried. Carved to Order. $5 Off 1st Order (Code: HIGHFIVE).</td>
+              </tr>
+              <tr>
+                <td><strong>“office catering Los Angeles” / “Culver City catering”</strong></td>
+                <td><strong>Feed the Flock — LA’s Best Chicken Catering</strong> — Feasts for 9–30+ ($189–$519). Scratch Sides &amp; Fresh Salsas. Order Direct Today.</td>
+              </tr>
+              <tr>
+                <td><strong>Competitor Conquesting (Pollo Loco / CAVA / Sweetgreen / Canes)</strong></td>
+                <td><strong>Skip the Fry Oil &amp; Heat Lamps</strong> — 24-Hr Citrus-Brined Free-Range Chicken. 6 LA Locations. Ready for Pickup in Minutes.</td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-chile">Spotify / LA Commuter Audio (15s &amp; 30s)</span>
+          <h3>405 &amp; 10 Freeway Drive-Time Spots</h3>
+          <div style="background:var(--surface-sand); padding:16px; border-radius:10px; font-size:13.5px; margin-bottom:14px;">
+            <strong style="font-family:var(--font-mono); font-size:11px; color:var(--chile-fresno);">SPOT A — 4:30 PM DINNER RESCUE (15s)</strong>
+            <p style="margin-top:6px;"><em>[SFX: Crisp knife carve through golden skin, upbeat SoCal guitar riff]</em><br/>
+            “Stuck on the 405 wondering what’s for dinner? Grab WILDBIRD’s $46 Chicken Dinner Box — feeds up to five with golden-roasted free-range chicken, scratch sides, chips &amp; guac, and fresh daily salsa. Order ahead on eatwildbird.com. Code HIGHFIVE saves five bucks.”</p>
+          </div>
+          <div style="background:var(--surface-sand); padding:16px; border-radius:10px; font-size:13.5px;">
+            <strong style="font-family:var(--font-mono); font-size:11px; color:var(--verde-tomatillo);">SPOT B — SPANISH / BILINGUAL PRIDE (15s)</strong>
+            <p style="margin-top:6px;"><em>[SFX: Sizzle + warm kitchen energy]</em><br/>
+            “El pollo bien hecho no es para una ocasión especial — es para un miércoles. WILDBIRD: marinado 24 horas en cítricos y chile, dorado al horno, nunca frito. Seis sucursales en Los Ángeles. Ordena hoy en eatwildbird.com.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 3: 6-STORE LA MICRO-BLITZ -->
+    <section class="wb-panel" id="panel-la-blitz" role="tabpanel">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Chapter 03 • Hyper-Local Dominance</div>
+          <h2 class="sec-title">The 6-Neighborhood Los Angeles Takeover</h2>
+        </div>
+        <p class="sec-sub">Generic LA-wide ads waste impressions. Each WILDBIRD store sits in a distinct micro-economy. Win the 1.5-mile radius around every store first.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="store-card">
+          <div class="store-head">
+            <div>
+              <div class="store-name">Westwood (UCLA)</div>
+              <div class="store-addr">10917 Lindbrook Dr, LA 90024</div>
+            </div>
+            <span class="tag tag-gold" style="margin:0;">Campus Engine</span>
+          </div>
+          <p style="font-size:13.5px; color:var(--ink-muted);"><strong>Core Tribe:</strong> 45,000+ UCLA students, Bruin athletes, Ronald Reagan Medical Center staff (shift-workers needing clean late/midday protein).</p>
+          <div class="store-stunt">
+            <strong>Signature Campaign Play</strong>
+            “BRUIN PROTEIN CLUB” — Sponsor 6 UCLA NIL student-athletes (basketball, soccer, track) + Wooden Center gym pop-up handing out $5 HIGHFIVE cards &amp; free CocoChata samples on Wednesdays. Push the $15 Burrito Mexicano (76–88g protein).
+          </div>
+        </article>
+
+        <article class="store-card">
+          <div class="store-head">
+            <div>
+              <div class="store-name">Hollywood</div>
+              <div class="store-addr">6374 W Sunset Blvd, Ste D, LA 90028</div>
+            </div>
+            <span class="tag tag-chile" style="margin:0;">Flagship Origin</span>
+          </div>
+          <p style="font-size:13.5px; color:var(--ink-muted);"><strong>Core Tribe:</strong> Sunset Gower/Netflix/entertainment production crews, music studios, creative agencies, Runyon Canyon hikers.</p>
+          <div class="store-stunt">
+            <strong>Signature Campaign Play</strong>
+            “CRAFT SERVICES UPGRADE” — Direct drop-offs of sample Taco Dorado boxes to 25 local production offices &amp; agencies along Sunset Blvd with a QR code for $50 off a first Medium/Large Catering Feast ($349–$519).
+          </div>
+        </article>
+
+        <article class="store-card">
+          <div class="store-head">
+            <div>
+              <div class="store-name">Culver City</div>
+              <div class="store-addr">10601 Washington Blvd #103, 90232</div>
+            </div>
+            <span class="tag tag-verde" style="margin:0;">Tech &amp; Studio HQ</span>
+          </div>
+          <p style="font-size:13.5px; color:var(--ink-muted);"><strong>Core Tribe:</strong> Sony Pictures, Amazon/MGM, Apple TV+, tech campuses, Westside young families.</p>
+          <div class="store-stunt">
+            <strong>Signature Campaign Play</strong>
+            “THE 12:00 PM SLACK TAKEOVER” — Geofenced LinkedIn &amp; IG ads hitting Culver office complexes Tue–Thu 10:30 AM–12:00 PM promoting group lunch orders + Burrito Boxes ($145, serves 10–20) with zero delivery friction.
+          </div>
+        </article>
+
+        <article class="store-card">
+          <div class="store-head">
+            <div>
+              <div class="store-name">El Segundo</div>
+              <div class="store-addr">2333 Utah Ave, Ste 101, 90245</div>
+            </div>
+            <span class="tag tag-gold" style="margin:0;">Pro Sports &amp; Aero</span>
+          </div>
+          <p style="font-size:13.5px; color:var(--ink-muted);"><strong>Core Tribe:</strong> Pro sports training hubs (Lakers/Kings/Chargers corridor), aerospace/defense engineers, South Bay fitness commuters.</p>
+          <div class="store-stunt">
+            <strong>Signature Campaign Play</strong>
+            “TRAIN LIKE A PRO. EAT LIKE ONE.” — Partner with South Bay run clubs, Barry’s/Equinox/CrossFit boxes, and corporate wellness coordinators to position the Half Bird (90g protein) &amp; Boneless Protein Plate (~51g) as El Segundo’s official training table.
+          </div>
+        </article>
+
+        <article class="store-card">
+          <div class="store-head">
+            <div>
+              <div class="store-name">DTLA</div>
+              <div class="store-addr">816 W 8th St, LA 90017</div>
+            </div>
+            <span class="tag tag-chile" style="margin:0;">Weekday Velocity</span>
+          </div>
+          <p style="font-size:13.5px; color:var(--ink-muted);"><strong>Core Tribe:</strong> Financial District attorneys, consultants, commercial real estate brokers, downtown loft residents, Crypto.com Arena event traffic.</p>
+          <div class="store-stunt">
+            <strong>Signature Campaign Play</strong>
+            “SKIP THE LINE. WIN LUNCH.” — Lobby screen ads &amp; elevator posters inside 8th St / Figueroa towers promoting WILDBIRD App order-ahead pickup (under 4 minutes) + corporate boardroom catering trials for executive assistants.
+          </div>
+        </article>
+
+        <article class="store-card">
+          <div class="store-head">
+            <div>
+              <div class="store-name">3rd &amp; La Brea</div>
+              <div class="store-addr">318 S La Brea Ave, LA 90036</div>
+            </div>
+            <span class="tag tag-verde" style="margin:0;">Culture &amp; Families</span>
+          </div>
+          <p style="font-size:13.5px; color:var(--ink-muted);"><strong>Core Tribe:</strong> Mid-City / Hancock Park / Miracle Mile families, Fairfax/La Brea streetwear &amp; creator crowd, weekend dinner crowds.</p>
+          <div class="store-stunt">
+            <strong>Signature Campaign Play</strong>
+            “WEDNESDAY DINNER BOX + MERCH DROP” — Lead with the $46 Chicken Dinner Box (feeds 4–5) for Hancock Park/Mid-City parents, paired with limited-run LA streetwear collabs riffing on WILDBIRD’s existing $28 “Birds Raised Right” tees.
+          </div>
+        </article>
+      </div>
+
+      <!-- Cultural Tentpole Stunt -->
+      <div class="card-dark stunt-grid">
+        <div>
+          <span class="tag tag-gold">Earned Media &amp; PR Detonator</span>
+          <h3 style="font-size:24px; margin-bottom:10px;">Signature Stunt: “TRADE YOUR FRIED BIRD DAY” (LA Citywide)</h3>
+          <p style="font-size:14px; color:#D5C9BC;">
+            One Wednesday per quarter across all 6 LA locations: show any receipt (or app) from a fried chicken chain or $20 salad chain on your phone, and get a <strong>$5 Quarter Bird Plate</strong> (regularly $16) when you download the WILDBIRD Rewards App.
+          </p>
+          <ul class="clean-list" style="margin-top:14px; color:#EFE4D1;">
+            <li><strong>Why it goes viral:</strong> Confident challenger energy (like Wendy’s/Liquid Death, but elevated and culinary) — local press (Eater LA, Infatuation LA, KTLA, TikTok food creators) eats it up.</li>
+            <li><strong>Why investors love it:</strong> Converts paid awareness directly into <strong>owned 1st-party app users</strong> with SMS/push retention for repeat Wednesday orders — slashing reliance on 25–30% third-party delivery commissions.</li>
+          </ul>
+        </div>
+        <div style="background:#241D18; border:1px solid #3D322A; border-radius:14px; padding:20px;">
+          <div style="font-family:var(--font-mono); font-size:11px; color:var(--gold-bright); text-transform:uppercase; margin-bottom:10px;">Target Stunt Economics (Single Day)</div>
+          <div style="display:grid; gap:10px; font-size:13px;">
+            <div style="display:flex; justify-content:space-between; border-bottom:1px solid #352C25; padding-bottom:6px;">
+              <span style="color:#BFB3A6;">Target Redemptions (6 Stores)</span><strong>1,800 – 2,400 guests</strong>
+            </div>
+            <div style="display:flex; justify-content:space-between; border-bottom:1px solid #352C25; padding-bottom:6px;">
+              <span style="color:#BFB3A6;">New App / SMS Opt-Ins</span><strong>100% gated via App</strong>
+            </div>
+            <div style="display:flex; justify-content:space-between; border-bottom:1px solid #352C25; padding-bottom:6px;">
+              <span style="color:#BFB3A6;">Add-On Upsell (Aguas Frescas / Guac)</span><strong>~$5–$8 incremental</strong>
+            </div>
+            <div style="display:flex; justify-content:space-between;">
+              <span style="color:#BFB3A6;">30-Day Repeat Rate Target</span><strong style="color:#6CE0A1;">30%+ full-price repeat</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 4: INVESTOR GROWTH THESIS -->
+    <section class="wb-panel" id="panel-investor" role="tabpanel">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Chapter 04 • Capital Raise &amp; Institutional Positioning</div>
+          <h2 class="sec-title">Why Investors Back WILDBIRD Now</h2>
+        </div>
+        <p class="sec-sub">Restaurant investors don’t fund “good food.” They fund repeatable unit economics, macro consumer tailwinds, operational simplicity, and founder-market fit. WILDBIRD hits all four.</p>
+      </div>
+
+      <!-- The 5-Pillar Investment Thesis -->
+      <div class="grid-2">
+        <div class="card">
+          <span class="tag tag-verde">Thesis Pillar 01 • Macro Tailwind Convergence</span>
+          <h3>The GLP-1, Clean-Protein &amp; Anti-Fry Era</h3>
+          <p style="font-size:14px; color:var(--ink-muted); margin-bottom:12px;">
+            Consumer demand is structurally shifting toward <strong>whole-food, high-protein, non-fried meals</strong> that deliver genuine satiety and clean ingredients. WILDBIRD naturally delivers <strong>41g–90g of protein per individual meal</strong> without tasting like “diet food.”
+          </p>
+          <ul class="clean-list">
+            <li><strong>Higher Visit Frequency:</strong> Unlike fried chicken (1–2x/month indulgence), golden-roasted chicken supports 2–4x/week habitual consumption.</li>
+            <li><strong>Broad Demographic Appeal:</strong> Wins Gen Z gym-goers, UCLA students, Hispanic &amp; multicultural families, corporate professionals, and health-focused parents simultaneously.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-gold">Thesis Pillar 02 • Operational Moat</span>
+          <h3>Single-Protein Discipline = Scalable Margins</h3>
+          <p style="font-size:14px; color:var(--ink-muted); margin-bottom:12px;">
+            “No steak. No shrimp. Just chicken.” isn’t just clever copy — it is a <strong>CFO’s dream operating model</strong> (the exact core discipline behind Raising Cane’s and In-N-Out’s category-leading margins).
+          </p>
+          <ul class="clean-list">
+            <li><strong>Purchasing Leverage:</strong> Concentrated volume in one core protein drives farm-direct negotiating power as store count scales from 6 → 25 → 100+.</li>
+            <li><strong>Compact Footprint Proof:</strong> Westwood opened in just <strong>650 sq ft</strong> (verified press), proving WILDBIRD can thrive in low-rent, high-density urban &amp; suburban boxes with lower CapEx per unit.</li>
+            <li><strong>Simplified Training &amp; Lower Waste:</strong> Tighter SKU matrix accelerates crew onboarding, kitchen throughput, and speed of service.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-chile">Thesis Pillar 03 • Multi-Daypart &amp; High-Check Mix</span>
+          <h3>Four Revenue Engines Under One Roof</h3>
+          <p style="font-size:14px; color:var(--ink-muted); margin-bottom:12px;">
+            WILDBIRD avoids the “lunch-only” trap that squeezes salad chains. Its menu architecture naturally monetizes every daypart and group size:
+          </p>
+          <ul class="clean-list">
+            <li><strong>Weekday Lunch ($15–$19):</strong> Protein Plates, Burrito Mexicano, Tostada Bowl, Caesar Wrap.</li>
+            <li><strong>Dinner &amp; Families ($36–$46):</strong> Whole Bird ($36) &amp; Chicken Dinner Box ($46, feeds 4–5).</li>
+            <li><strong>High-Ticket Catering ($135–$519):</strong> Small/Medium/Large Feasts, Burrito Boxes, Rolled Taco Boxes — high incremental margin with zero extra dining-room seats.</li>
+            <li><strong>Direct Digital &amp; Merch:</strong> Native WILDBIRD Rewards App + $4–$6.50 high-margin scratch sides, aguas frescas, and cookies.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-dark">Thesis Pillar 04 • Founder &amp; Generational Edge</span>
+          <h3>50 Years of Craft, Zero Corporate Soullessness</h3>
+          <p style="font-size:14px; color:var(--ink-muted); margin-bottom:12px;">
+            Most emerging fast-casual concepts are invented in pitch decks. Founder <strong>Oscar Rembao</strong> grew up inside a multi-generation Sinaloa chicken legacy (1975 Pollo Feliz → 2001 Chickenuevo → 2020 WILDBIRD).
+          </p>
+          <ul class="clean-list">
+            <li><strong>Battle-Tested Resilience:</strong> Launched store #1 in Hollywood during COVID-19 (2020) and scaled organically to 6 high-profile LA locations.</li>
+            <li><strong>Sunbelt Portability:</strong> Authentic bilingual SoCal-Mex positioning travels effortlessly across Orange County, San Diego, Phoenix/Tucson, Las Vegas, and Texas (Austin, Dallas, Houston).</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Investor Pitch Deck + Data Room Readiness Table -->
+      <div class="card" style="margin-top:24px;">
+        <span class="tag tag-verde">Investor Readiness &amp; Proof Architecture</span>
+        <h3>What to Put in the Investor Data Room (Before Approaching Funds)</h3>
+        <p style="font-size:13.5px; color:var(--ink-muted); margin-bottom:10px;">
+          Our advertising campaign creates the <strong>brand heat</strong> that gets investors returning your emails. Pairing that heat with these 6 audited metrics closes the round at a premium valuation:
+        </p>
+        <div class="table-scroll">
+        <table class="wb-table">
+          <thead>
+            <tr>
+              <th>Investor Metric</th>
+              <th>Why Growth Equity / Restaurant VCs Care</th>
+              <th>How This Ad Campaign Directly Moves It</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>AUV &amp; Same-Store Sales (SSS)</strong></td>
+              <td>Proves organic demand &amp; brand momentum across all 6 LA boxes.</td>
+              <td>Hyper-local 6-store blitz + Wednesday habit drives immediate weekly comp lift.</td>
+            </tr>
+            <tr>
+              <td><strong>Sales-to-Investment Ratio (Cash-on-Cash)</strong></td>
+              <td>Small footprint (e.g., 650 sq ft Westwood proof) + strong AUV = elite payback (&lt;24 mos target).</td>
+              <td>Off-premise Dinner Boxes &amp; Catering grow sales per sq ft without needing larger dining rooms.</td>
+            </tr>
+            <tr>
+              <td><strong>4-Wall Store EBITDA &amp; Prime Cost</strong></td>
+              <td>Single-protein focus should deliver disciplined COGS + labor efficiency.</td>
+              <td>Shifting orders to 1st-party App (`HIGHFIVE`) recaptures 20–30% margin lost to UberEats/DoorDash.</td>
+            </tr>
+            <tr>
+              <td><strong>Catering % of Total Sales</strong></td>
+              <td>Investors award higher multiples to brands with 15–25%+ predictable B2B catering revenue.</td>
+              <td>Dedicated Studio/Office Catering blitz in Culver City, Hollywood, El Segundo &amp; DTLA.</td>
+            </tr>
+            <tr>
+              <td><strong>Repeat Frequency &amp; Loyalty Cohort</strong></td>
+              <td>Shows WILDBIRD is a weekly habit, not a one-time novelty.</td>
+              <td>WILDBIRD Rewards App + Wednesday SMS drops turn first-timers into 3x/month regulars.</td>
+            </tr>
+            <tr>
+              <td><strong>White-Space Expansion Map</strong></td>
+              <td>Proves 100+ unit national runway beyond Los Angeles.</td>
+              <td>Phase 1: LA Fortress (6→12) • Phase 2: SoCal (OC/SD) • Phase 3: AZ/NV/TX Sunbelt.</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 5: INTERACTIVE BUDGET & ROI SIMULATOR -->
+    <section class="wb-panel" id="panel-simulator" role="tabpanel">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Chapter 05 • Interactive Media &amp; Growth Lab</div>
+          <h2 class="sec-title">Campaign Budget Allocator &amp; 90-Day ROI Modeler</h2>
+        </div>
+        <p class="sec-sub">Adjust monthly ad spend and select your strategic goal to model channel split, direct-order acquisition, catering pipeline, and investor brand visibility.</p>
+      </div>
+
+      <div class="sim-shell">
+        <div class="sim-controls js-only js-only-grid">
+          <div>
+            <label for="budget-range" style="font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:0.12em; color:var(--gold-bright);">Monthly Campaign Spend (Across 6 LA Stores)</label>
+            <div class="budget-display" id="budget-readout">$45,000<span style="font-size:16px; color:#BFB3A6; font-family:var(--font-mono);"> / mo</span></div>
+            <input type="range" id="budget-range" class="budget-slider" min="15000" max="150000" step="5000" value="45000" />
+            <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:11px; color:#9E9285; margin-top:6px;">
+              <span>$15K (Scrappy Local)</span>
+              <span>$45K (Growth Standard)</span>
+              <span>$100K+ (LA Category Blitz)</span>
+            </div>
+          </div>
+
+          <div>
+            <div style="font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:0.12em; color:var(--gold-bright);">Select Campaign Priority Mode</div>
+            <div class="mode-grid">
+              <button class="mode-btn active" data-mode="balanced">
+                <strong>Balanced Growth</strong>
+                <span>Store Traffic + Catering + Fame</span>
+              </button>
+              <button class="mode-btn" data-mode="investor">
+                <strong>Investor Halo Blitz</strong>
+                <span>Max LA OOH, PR &amp; Brand Heat</span>
+              </button>
+              <button class="mode-btn" data-mode="catering">
+                <strong>Catering Revenue Engine</strong>
+                <span>B2B Office, Studio &amp; Campus</span>
+              </button>
+              <button class="mode-btn" data-mode="direct">
+                <strong>App &amp; Direct Orders</strong>
+                <span>High-ROAS Paid Social &amp; Search</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Static Header Shown Only When JS Is Disabled (iMessage Quick Look) -->
+        <div class="nojs-only" style="padding-bottom:20px; margin-bottom:22px; border-bottom:1px solid #352D27;">
+          <div style="font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:0.12em; color:var(--gold-bright);">Recommended Baseline Plan (Across 6 LA Stores) • Balanced Growth Mode</div>
+          <div class="budget-display" style="margin-bottom:6px;">$45,000<span style="font-size:16px; color:#BFB3A6; font-family:var(--font-mono);"> / mo</span></div>
+          <div style="font-size:13px; color:#BFB3A6;">Balanced mix of LA OOH fame, direct app order acquisition, and corporate catering — see the full 4-Mode &amp; Spend-Tier comparison table immediately below.</div>
+        </div>
+
+        <!-- Modeled Output KPIs -->
+        <div class="sim-kpis">
+          <div class="sim-kpi">
+            <div class="sim-kpi-lbl">Est. Monthly LA Impressions</div>
+            <div class="sim-kpi-val" id="kpi-impr">4.9M</div>
+            <div class="sim-kpi-sub" id="kpi-impr-sub">OOH + Social + Search reach</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-lbl">Est. New Direct App Orders / Mo</div>
+            <div class="sim-kpi-val" id="kpi-orders">2,340</div>
+            <div class="sim-kpi-sub" id="kpi-cac">Target Blended CAC: $11–$14</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-lbl">Est. Catering Pipeline / Mo</div>
+            <div class="sim-kpi-val" id="kpi-catering">$48,600</div>
+            <div class="sim-kpi-sub">Avg Feast/Box Order: ~$295</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-lbl">Projected 90-Day Direct Lift</div>
+            <div class="sim-kpi-val" id="kpi-rev" style="color:var(--gold-bright);">$357K</div>
+            <div class="sim-kpi-sub">Includes 1.7x 60-day repeat factor</div>
+          </div>
+        </div>
+
+        <!-- Channel Allocation Bars (Pre-Rendered for iMessage / Zero-JS, Dynamically Updated When JS Is Active) -->
+        <div style="font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:0.12em; color:var(--gold-bright); margin-bottom:10px;">Recommended Channel Spend Breakdown</div>
+        <div id="alloc-container">
+          <div class="alloc-row">
+            <div style="font-weight:700; color:#F5ECDC;">Paid Social (TikTok / Meta Reels)</div>
+            <div class="alloc-bar-bg"><div class="alloc-bar-fill" style="width:32%; background:#E59A1A;"></div></div>
+            <div style="font-family:var(--font-mono); color:#BFB3A6; text-align:right;">32%</div>
+            <div style="font-family:var(--font-mono); font-weight:700; color:#F7B733; text-align:right;">$14,400</div>
+          </div>
+          <div class="alloc-row">
+            <div style="font-weight:700; color:#F5ECDC;">LA Out-of-Home (Sunset / 405 / Bus)</div>
+            <div class="alloc-bar-bg"><div class="alloc-bar-fill" style="width:24%; background:#C8381E;"></div></div>
+            <div style="font-family:var(--font-mono); color:#BFB3A6; text-align:right;">24%</div>
+            <div style="font-family:var(--font-mono); font-weight:700; color:#F7B733; text-align:right;">$10,800</div>
+          </div>
+          <div class="alloc-row">
+            <div style="font-weight:700; color:#F5ECDC;">Paid Search &amp; Google Maps Local</div>
+            <div class="alloc-bar-bg"><div class="alloc-bar-fill" style="width:18%; background:#1E6B42;"></div></div>
+            <div style="font-family:var(--font-mono); color:#BFB3A6; text-align:right;">18%</div>
+            <div style="font-family:var(--font-mono); font-weight:700; color:#F7B733; text-align:right;">$8,100</div>
+          </div>
+          <div class="alloc-row">
+            <div style="font-weight:700; color:#F5ECDC;">B2B Catering Drops &amp; LinkedIn</div>
+            <div class="alloc-bar-bg"><div class="alloc-bar-fill" style="width:14%; background:#F7B733;"></div></div>
+            <div style="font-family:var(--font-mono); color:#BFB3A6; text-align:right;">14%</div>
+            <div style="font-family:var(--font-mono); font-weight:700; color:#F7B733; text-align:right;">$6,300</div>
+          </div>
+          <div class="alloc-row">
+            <div style="font-weight:700; color:#F5ECDC;">LA Creators, UCLA NIL &amp; Stunts</div>
+            <div class="alloc-bar-bg"><div class="alloc-bar-fill" style="width:12%; background:#8ECAE6;"></div></div>
+            <div style="font-family:var(--font-mono); color:#BFB3A6; text-align:right;">12%</div>
+            <div style="font-family:var(--font-mono); font-weight:700; color:#F7B733; text-align:right;">$5,400</div>
+          </div>
+        </div>
+
+        <div class="sim-note">
+          <strong>Planning Disclosure:</strong> Figures above are modeled fast-casual media planning benchmarks (using WILDBIRD’s published $15–$46 menu prices, $135–$519 catering tiers, and standard LA CPM/CPA ranges) for campaign budgeting — not audited historical financials. Calibrate against live POS &amp; app attribution in Weeks 1–4.
+        </div>
+      </div>
+
+      <!-- All 4 Strategic Modes & Spend Tiers Reference Table (Always Accessible — Ideal for iMessage & Investor Review) -->
+      <div class="card" style="margin-top:24px;">
+        <span class="tag tag-dark">Full Scenario Matrix • All 4 Modes &amp; Budget Tiers</span>
+        <h3>Side-by-Side Campaign Scenarios (Modeled Benchmarks)</h3>
+        <p style="font-size:13.5px; color:var(--ink-muted); margin-bottom:10px;">
+          Compare all four strategic operating modes at the <strong>$45K/mo Growth Standard</strong> plus <strong>$15K Scrappy</strong> and <strong>$100K LA Blitz</strong> scaling tiers without needing interactive controls.
+        </p>
+        <div class="table-scroll">
+        <table class="wb-table">
+          <thead>
+            <tr>
+              <th>Strategic Mode / Spend Tier</th>
+              <th>Primary Channel Weighting</th>
+              <th>Est. Mo. Impressions</th>
+              <th>Est. Direct Orders / Mo</th>
+              <th>Est. Catering Pipeline / Mo</th>
+              <th>90-Day Direct Lift</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Balanced Growth ($45K/mo)</strong></td>
+              <td>32% Social • 24% OOH • 18% Search • 14% B2B • 12% Creators</td>
+              <td>4.9M</td>
+              <td>2,340 ($11–$14 CAC)</td>
+              <td>$48,600</td>
+              <td><strong>$357K</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Investor Halo Blitz ($45K/mo)</strong></td>
+              <td>40% LA OOH • 24% Brand Social • 18% PR/Creators • 10% Search • 8% Tastings</td>
+              <td>6.7M</td>
+              <td>1,755 ($14–$18 CAC)</td>
+              <td>$32,400</td>
+              <td><strong>$260K</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Catering Revenue Engine ($45K/mo)</strong></td>
+              <td>38% B2B Drops/LinkedIn • 26% Catering Search • 18% Social • 12% OOH • 6% Kits</td>
+              <td>3.5M</td>
+              <td>1,530 ($13–$16 CAC)</td>
+              <td>$105,750</td>
+              <td><strong>$378K</strong></td>
+            </tr>
+            <tr>
+              <td><strong>App &amp; Direct Orders ($45K/mo)</strong></td>
+              <td>44% ASMR/Macro Social • 26% Search/Maps • 16% Creators • 8% SMS • 6% Transit</td>
+              <td>4.3M</td>
+              <td>3,060 ($9–$12 CAC)</td>
+              <td>$28,800</td>
+              <td><strong>$399K</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Scrappy Local Tier ($15K/mo • Balanced)</strong></td>
+              <td>Hyper-local 2-mile radius around all 6 stores (Search + Social + Sample Drops)</td>
+              <td>1.6M</td>
+              <td>780 ($11–$14 CAC)</td>
+              <td>$16,200</td>
+              <td><strong>$119K</strong></td>
+            </tr>
+            <tr>
+              <td><strong>LA Category Blitz ($100K/mo • Balanced)</strong></td>
+              <td>Full Sunset/405 OOH domination + UCLA NIL + 30 creators + citywide PR stunt</td>
+              <td>10.8M</td>
+              <td>5,200 ($11–$14 CAC)</td>
+              <td>$108,000</td>
+              <td><strong>$794K</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+
+      <!-- 90-Day Rollout Roadmap -->
+      <div class="grid-3" style="margin-top:24px;">
+        <div class="card">
+          <span class="tag tag-gold">Days 1–30 • Foundation &amp; Ignition</span>
+          <h3>Build the Engine &amp; Capture Intent</h3>
+          <ul class="clean-list">
+            <li>Shoot 1 hero brand film + 12 modular vertical food-carve &amp; protein-macro assets in 1 studio day.</li>
+            <li>Launch Google Search/Maps + Meta/TikTok geofenced ads (2-mile radius around all 6 stores) pushing code <strong>HIGHFIVE</strong>.</li>
+            <li>Stand up dedicated Catering Landing Page + 1-click LA sample drop request form.</li>
+            <li>Launch Investor Narrative Memo + Founder LinkedIn thought leadership cadence.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag tag-chile">Days 31–60 • LA Fame &amp; Creator Wave</span>
+          <h3>Own the Streets &amp; Feeds</h3>
+          <ul class="clean-list">
+            <li>Activate digital OOH billboards on Sunset Blvd, 405 corridor, Culver/Westwood bus shelters.</li>
+            <li>Seed 30 LA creators (10 fitness/protein, 10 LA food/SoCal-Mex, 10 UCLA/Westside lifestyle) with custom “Birds Raised Right” kits.</li>
+            <li>Execute <strong>“Trade Your Fried Bird Day”</strong> Wednesday app-download stunt across all 6 locations.</li>
+            <li>Deploy B2B catering drops to 100 Culver, Hollywood, El Segundo &amp; DTLA office managers.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag tag-verde">Days 61–90 • Scale &amp; Investor Close</span>
+          <h3>Prove Comp Lift &amp; Pitch Capital</h3>
+          <ul class="clean-list">
+            <li>Kill bottom 30% ad creative; double spend behind top-ROAS hooks &amp; highest-LTV store zones.</li>
+            <li>Launch automated SMS/Push <strong>“Win Wednesday”</strong> retention triggers for app cohorts.</li>
+            <li>Package 60-day campaign traction (app growth, catering pipeline, comp lift, press clips) into Investor Roadshow Deck.</li>
+            <li>Host “Taste the Thesis” private investor dinners &amp; kitchen tours at Hollywood / 3rd &amp; La Brea.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 6: LAUNCH EXECUTION KIT -->
+    <section class="wb-panel" id="panel-launch-kit" role="tabpanel">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Chapter 06 • Copy-Paste Execution Assets</div>
+          <h2 class="sec-title">Investor Outreach, Catering Scripts &amp; KPI Scorecard</h2>
+        </div>
+        <p class="sec-sub">Zero fluff. Use these exact outreach templates tomorrow morning to book investor meetings, lock recurring office catering, and brief LA creators.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <span class="tag tag-dark">Template 01 • Investor Cold / Warm Outreach Email</span>
+          <h3>Subject: Raising Cane’s focus × CAVA tailwinds (6 LA units)</h3>
+          <div class="script-box" id="script-investor">
+            <button class="copy-btn js-only" data-copy="script-investor">Copy</button>Hi [Investor Name],
+
+Quick question — if you could back a fast-casual concept combining Raising Cane’s single-protein operational focus with CAVA’s clean, everyday flavor tailwinds — already proven across 6 Los Angeles locations — would you want to taste it?
+
+We’re building WILDBIRD (eatwildbird.com): golden-roasted, free-range SoCal-Mex chicken. No steak. No shrimp. Never fried. Every bird is butterflied by hand, brined 24 hours in citrus &amp; chile, and carved to order.
+
+Why investors are leaning in right now:
+• 50-year family chicken lineage (1975 Pollo Feliz → 2001 Chickenuevo → WILDBIRD LA)
+• Built for the protein &amp; clean-eating wave (41g–90g real protein per plate, $15–$19)
+• Single-SKU kitchen simplicity + proven small-box adaptability (Westwood opened in 650 sq ft)
+• 4 revenue engines: lunch plates, $46 family dinner boxes, $189–$519 corporate catering, and direct app loyalty
+
+We’re currently preparing our next stage of expansion and launching an LA-wide growth campaign. I’d love to drop off a WILDBIRD spread for your team or grab 20 minutes next week to walk through unit economics and our expansion plan.
+
+Open to Tuesday or Thursday afternoon?
+
+Best,
+[Name] | WILDBIRD®</div>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-chile">Template 02 • B2B Studio &amp; Office Catering Outreach</span>
+          <h3>Subject: Upgrade [Company]’s Wednesday lunch (free sample drop)</h3>
+          <div class="script-box" id="script-catering">
+            <button class="copy-btn js-only" data-copy="script-catering">Copy</button>Hi [EA / Office Manager Name],
+
+If your team in [Culver City / El Segundo / Hollywood / DTLA] is tired of lukewarm sandwiches and heavy lunches that put everyone to sleep by 2 PM — we’d love to drop off a complimentary WILDBIRD tasting box for your desk this week.
+
+WILDBIRD is right down the street at [Store Address]. We do one thing and master it: free-range, 24-hour citrus-brined golden-roasted chicken (never fried) with scratch-made sides, fresh daily salsas, and warm tortillas.
+
+Teams love us because:
+• High-protein, GF/DF-friendly options that actually energize the room
+• Simple turnkey Feasts for 9–30+ ($189–$519) or Burrito Boxes ($145)
+• Zero setup stress — hot, carved, and ready to serve
+
+Can I send over a complimentary sampler for you and 2–3 colleagues this Wednesday around 11:45 AM?
+
+Best,
+[Name] | WILDBIRD® Catering • eatwildbird.com</div>
+        </div>
+      </div>
+
+      <!-- Creator Brief + KPI Dashboard -->
+      <div class="grid-2" style="margin-top:24px;">
+        <div class="card-sand">
+          <span class="tag tag-gold">Template 03 • LA Creator Seeding Brief</span>
+          <h3>“Never Give Creators a Boring Script”</h3>
+          <ul class="clean-list">
+            <li><strong>The Box:</strong> Deliver a custom hot Feast Box (Half Bird + Chicken Tinga Plate + Brussels Sprouts + Street Corn + all 7 Salsas + CocoChata + “Birds Raised Right” tee).</li>
+            <li><strong>The 3 Non-Negotiable Shots:</strong> (1) Audio crunch/carve of golden skin, (2) Wild Sauce &amp; Salsa Verde pour, (3) Honest reaction + exact protein/price callout (e.g., “90g protein for $19”).</li>
+            <li><strong>The Unique Tracking Hook:</strong> Every creator gets a personalized first-order code (or `HIGHFIVE` + UTM link) so we track actual store redemptions, not vanity likes.</li>
+            <li><strong>Usage Rights:</strong> Lock 90-day paid whitelisting rights upfront so winning organic Reels immediately become paid Meta/TikTok ads.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-verde">Executive Weekly KPI Scorecard</span>
+          <h3>How We Measure Campaign Success</h3>
+          <div class="table-scroll">
+          <table class="wb-table">
+            <thead>
+              <tr>
+                <th>Growth Pillar</th>
+                <th>North-Star KPI</th>
+                <th>90-Day Target Benchmark</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Direct Digital</strong></td>
+                <td>1st-Party Order Share &amp; `HIGHFIVE` Redemptions</td>
+                <td>+25–35% direct order mix; &lt;$14 blended new-guest CAC</td>
+              </tr>
+              <tr>
+                <td><strong>Frequency</strong></td>
+                <td>30-Day App Repeat Rate (Wednesdays)</td>
+                <td>&ge; 30% repeat within 30 days of 1st app order</td>
+              </tr>
+              <tr>
+                <td><strong>Catering B2B</strong></td>
+                <td>Recurring Corporate/Studio Accounts</td>
+                <td>25+ net-new active LA corporate catering accounts</td>
+              </tr>
+              <tr>
+                <td><strong>Investor Heat</strong></td>
+                <td>Qualified Investor Meetings &amp; Tasting Drops</td>
+                <td>15–20 institutional/angel meetings booked via brand + PR</td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="wb-footer">
+    <div class="wb-footer-inner">
+      <span>WILDBIRD® MASTER ADVERTISING &amp; INVESTOR GROWTH CAMPAIGN • BUILT FOR THE BOLD. BETTER CHICKEN.</span>
+      <span>GROUNDED IN EATWILDBIRD.COM VERIFIED MENU, LINEAGE &amp; 6 LA LOCATIONS • PLANNING PROJECTIONS LABELED</span>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Main Section Tab Switching (Progressive Enhancement on top of anchor links)
+    const tabBtns = document.querySelectorAll('.wb-tab-btn');
+    const panels = document.querySelectorAll('.wb-panel');
+
+    function activateTab(target, shouldScroll) {
+      tabBtns.forEach(b => {
+        const isMatch = b.dataset.tab === target;
+        b.classList.toggle('active', isMatch);
+        b.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+      });
+
+      if (target === 'all') {
+        document.documentElement.classList.add('view-all-panels');
+        panels.forEach(p => p.classList.add('active'));
+      } else {
+        document.documentElement.classList.remove('view-all-panels');
+        panels.forEach(p => p.classList.remove('active'));
+        const activePanel = document.getElementById('panel-' + target);
+        if (activePanel) activePanel.classList.add('active');
+      }
+
+      if (shouldScroll) {
+        const navEl = document.querySelector('.wb-nav');
+        if (navEl) window.scrollTo({ top: navEl.offsetTop - 2, behavior: 'smooth' });
+      }
+    }
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        activateTab(btn.dataset.tab, true);
+      });
+    });
+
+    // Respect URL hash on load (e.g. #panel-investor) if opened directly in Safari/Chrome
+    if (window.location.hash && window.location.hash.startsWith('#panel-')) {
+      const hashTab = window.location.hash.replace('#panel-', '');
+      if (document.getElementById('panel-' + hashTab)) {
+        activateTab(hashTab, false);
+      }
+    }
+
+    // 2. Interactive Billboard Studio (Filters HTML-embedded Bilingual Cards)
+    let currentBB = 'flagship';
+    let currentLang = 'en';
+
+    function renderBillboards() {
+      const cards = document.querySelectorAll('.bb-card');
+      cards.forEach(card => {
+        const matchCard = (currentBB === 'all' || card.dataset.bbCard === currentBB);
+        card.classList.toggle('is-hidden', !matchCard);
+
+        const blocks = card.querySelectorAll('.bb-lang-block');
+        blocks.forEach(block => {
+          const matchLang = (currentLang === 'both' || block.dataset.bbLang === currentLang);
+          block.classList.toggle('is-hidden', !matchLang);
+        });
+      });
+
+      document.documentElement.classList.toggle('bb-single-lang', currentLang !== 'both');
+    }
+
+    document.querySelectorAll('[data-bb]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-bb]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentBB = btn.dataset.bb;
+        renderBillboards();
+      });
+    });
+
+    document.querySelectorAll('[data-lang]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-lang]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentLang = btn.dataset.lang;
+        renderBillboards();
+      });
+    });
+
+    renderBillboards();
+
+    // 3. Interactive Budget & ROI Simulator
+    const modes = {
+      balanced: {
+        channels: [
+          { name: "Paid Social (TikTok / Meta Reels)", pct: 32, color: "#E59A1A" },
+          { name: "LA Out-of-Home (Sunset / 405 / Bus)", pct: 24, color: "#C8381E" },
+          { name: "Paid Search & Google Maps Local", pct: 18, color: "#1E6B42" },
+          { name: "B2B Catering Drops & LinkedIn", pct: 14, color: "#F7B733" },
+          { name: "LA Creators, UCLA NIL & Stunts", pct: 12, color: "#8ECAE6" }
+        ],
+        imprPerK: 108,
+        ordersPerK: 52,
+        cateringPerK: 1080,
+        cacRange: "$11–$14"
+      },
+      investor: {
+        channels: [
+          { name: "LA Out-of-Home (Sunset / 405 / Westside)", pct: 40, color: "#C8381E" },
+          { name: "Paid Social (Founder Story + Brand Film)", pct: 24, color: "#E59A1A" },
+          { name: "LA Creators, PR & Trade-Your-Bird Stunt", pct: 18, color: "#8ECAE6" },
+          { name: "Paid Search & Google Maps Local", pct: 10, color: "#1E6B42" },
+          { name: "B2B Catering & Investor Tastings", pct: 8, color: "#F7B733" }
+        ],
+        imprPerK: 148,
+        ordersPerK: 39,
+        cateringPerK: 720,
+        cacRange: "$14–$18"
+      },
+      catering: {
+        channels: [
+          { name: "B2B Catering Drops, LinkedIn & Sales Ops", pct: 38, color: "#F7B733" },
+          { name: "Paid Search (LA Catering High-Intent)", pct: 26, color: "#1E6B42" },
+          { name: "Paid Social (Office & Studio Geofence)", pct: 18, color: "#E59A1A" },
+          { name: "LA Out-of-Home (Culver / DTLA / El Segundo)", pct: 12, color: "#C8381E" },
+          { name: "Local Ambassadors & Sample Kits", pct: 6, color: "#8ECAE6" }
+        ],
+        imprPerK: 78,
+        ordersPerK: 34,
+        cateringPerK: 2350,
+        cacRange: "$13–$16"
+      },
+      direct: {
+        channels: [
+          { name: "Paid Social (ASMR & Protein Macro Direct)", pct: 44, color: "#E59A1A" },
+          { name: "Paid Search & Google Maps Conquest", pct: 26, color: "#1E6B42" },
+          { name: "LA Creators + Whitelisted Reels", pct: 16, color: "#8ECAE6" },
+          { name: "App SMS/Push & Wednesday Stunts", pct: 8, color: "#F7B733" },
+          { name: "Hyper-Local Transit / Bus Shelters", pct: 6, color: "#C8381E" }
+        ],
+        imprPerK: 96,
+        ordersPerK: 68,
+        cateringPerK: 640,
+        cacRange: "$9–$12"
+      }
+    };
+
+    let activeMode = 'balanced';
+    const budgetSlider = document.getElementById('budget-range');
+
+    function formatMoney(n) {
+      return '$' + Math.round(n).toLocaleString('en-US');
+    }
+
+    function updateSimulator() {
+      const budget = Number(budgetSlider.value);
+      const k = budget / 1000;
+      const m = modes[activeMode];
+
+      document.getElementById('budget-readout').innerHTML =
+        formatMoney(budget) + '<span style="font-size:16px; color:#BFB3A6; font-family:var(--font-mono);"> / mo</span>';
+
+      const imprM = ((k * m.imprPerK) / 1000).toFixed(1) + 'M';
+      const monthlyOrders = Math.round(k * m.ordersPerK);
+      const monthlyCatering = Math.round(k * m.cateringPerK);
+      // 90-day modeled direct revenue: (3 months direct orders * $22 avg ticket * 1.7 repeat factor) + (3 months catering * 0.65 close rate)
+      const rev90 = (monthlyOrders * 3 * 22 * 1.7) + (monthlyCatering * 3 * 0.65);
+
+      document.getElementById('kpi-impr').textContent = imprM;
+      document.getElementById('kpi-orders').textContent = monthlyOrders.toLocaleString('en-US');
+      document.getElementById('kpi-cac').textContent = 'Target Blended CAC: ' + m.cacRange;
+      document.getElementById('kpi-catering').textContent = formatMoney(monthlyCatering);
+      document.getElementById('kpi-rev').textContent = '$' + Math.round(rev90 / 1000) + 'K';
+
+      const container = document.getElementById('alloc-container');
+      container.innerHTML = m.channels.map(ch => {
+        const dollars = budget * (ch.pct / 100);
+        return `
+          <div class="alloc-row">
+            <div style="font-weight:700; color:#F5ECDC;">${ch.name}</div>
+            <div class="alloc-bar-bg">
+              <div class="alloc-bar-fill" style="width:${ch.pct}%; background:${ch.color};"></div>
+            </div>
+            <div style="font-family:var(--font-mono); color:#BFB3A6; text-align:right;">${ch.pct}%</div>
+            <div style="font-family:var(--font-mono); font-weight:700; color:#F7B733; text-align:right;">${formatMoney(dollars)}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    budgetSlider.addEventListener('input', updateSimulator);
+    document.querySelectorAll('.mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeMode = btn.dataset.mode;
+        updateSimulator();
+      });
+    });
+    updateSimulator();
+
+    // 4. Copy Buttons
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.copy;
+        const box = document.getElementById(id);
+        const text = box.innerText.replace(/^Copy\s*/, '').trim();
+        navigator.clipboard.writeText(text).then(() => {
+          btn.textContent = 'Copied!';
+          setTimeout(() => { btn.textContent = 'Copy'; }, 1600);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
